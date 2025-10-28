@@ -14,7 +14,7 @@ public class CartPage {
     private WebDriverWait wait;
 
     private By cartItems = By.cssSelector(".productGroup"); // sepetteki ürünü kontrol etmek
-    private By checkoutBtn = By.id("js-buyBtn"); // ödeme sayfasına ilerlemek
+    private By checkoutBtn = By.id("js-buyBtn"); // ödeme sayfasına ilerlemek için
 
     public CartPage(WebDriver driver) {
         this.driver = driver;
