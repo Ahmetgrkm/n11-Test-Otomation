@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="n11 Suite">
+    <test name="Cucumber Tests">
+        <classes>
+            <class name="com.mycompany.n11.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
